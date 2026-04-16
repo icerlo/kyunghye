@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Chrome: localhost (서버 자동 실행)",
+      "url": "http://localhost:8080/run.html",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "Start HTTP Server"
+    },
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Chrome: localhost만 (서버는 직접 켜기)",
+      "url": "http://localhost:8080/run.html",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}
